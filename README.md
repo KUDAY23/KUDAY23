@@ -14,10 +14,9 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Full Stack Developer** and **Content Creator** dedicated to building amazing digital experiences and sharing knowledge with the community. I love turning ideas into reality through code and creating engaging technical content on LinkedIn.
+I'm a passionate **Full Stack Developer**  dedicated to building amazing digital experiences. I love turning ideas into reality through code and creating engaging technical content on LinkedIn.
 
 - 🎯 **Passionate** about building scalable applications
-- 📱 **Content Creator** sharing tech insights on LinkedIn
 - 🌱 **Always learning** new technologies and best practices
 - 💡 **Problem solver** with a creative mindset
 - 🤝 **Community enthusiast** who loves collaborating
